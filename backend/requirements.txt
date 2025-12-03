@@ -1,0 +1,33 @@
+# FastAPI / ASGI
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Pydantic 2 (без окремого піну core)
+pydantic>=2.11,<3
+pydantic-settings>=2.2,<3
+
+# БД
+sqlalchemy==2.0.25
+alembic==1.13.1
+asyncpg>=0.30
+psycopg[binary]==3.2.10
+
+# Безпека / JWT / паролі
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# Утиліти
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+pytz==2024.1
+loguru==0.7.2
+fastapi-cors==0.0.6
+openpyxl==3.1.2
+email-validator==2.1.0
+
+# Тести (опційно)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
